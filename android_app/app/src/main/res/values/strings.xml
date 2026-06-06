@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Proof Visualizer</string>
+    <string name="enter_proof">Enter proof (e.g., a=b; a+c=b+c)</string>
+    <string name="verify_button">Verify</string>
+    <string name="result_label">Result:</string>
+</resources>
